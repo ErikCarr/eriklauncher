@@ -1,14 +1,14 @@
 {
   "pc": {
-    "versao": "1.47.0",
-    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-v1.47.0/EriKLauncher-v1.47.0.exe",
-    "sha256": "edd4aaab1a3a0f52e1c0b74aa289364c7f7521dd3dca83e3f3aff3ed53f8db23",
-    "tamanho": 100846400,
+    "versao": "1.47.1",
+    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-v1.47.1/EriKLauncher-v1.47.1.exe",
+    "sha256": "cdb0965815e9b2e3c569bca00fa9813bfa97eacfa28e9d2cb7b909f5d9904d29",
+    "tamanho": 100847683,
     "notas": [
-      "O servidor das sessoes agora fica numa maquina na nuvem, sempre no ar (nao depende mais do PC do Erik ligado). Fila de verdade na Sala do Erik: voce entra na fila e entra sozinho na sua vez."
+      "Ajuste pequeno no painel do Host (o servidor que fica na nuvem). Nada muda para quem joga."
     ],
-    "data": "2026-11-27",
-    "assinatura": "MEUCIHN/kmJ2zV7uVPDU40nyveghHOuotDcJlMoqTgdiHJ0AAiEA2kUlkpt03DMptP8lFaiCznQGKfGHUdQznyYMttoA7cs="
+    "data": "2026-12-02",
+    "assinatura": "MEYCIQC6SDzbjpah5ve4ppdo1eeYyuBPR8vK2jC8C7D67pJApAIhAPQCn8dwN/bdNobb56NMtsaJlPq5HHIGCF0m4vwqprEb"
   },
   "celular": {
     "versao": "1.47.0",
