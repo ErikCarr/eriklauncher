@@ -11,14 +11,14 @@
     "assinatura": "MEYCIQC6SDzbjpah5ve4ppdo1eeYyuBPR8vK2jC8C7D67pJApAIhAPQCn8dwN/bdNobb56NMtsaJlPq5HHIGCF0m4vwqprEb"
   },
   "celular": {
-    "versao": "1.47.0",
-    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-celular-v1.47.0/EriKLauncher-Celular-v1.47.0.apk",
-    "sha256": "2d48ccf9a3f8bf476868219cc99dfd0481cc53157358c7f44d7fbf7f3d9044c8",
+    "versao": "1.47.1",
+    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-celular-v1.47.1/EriKLauncher-Celular-v1.47.1.apk",
+    "sha256": "a984206df32e7adf5332937975af936ec12c191ef15fdf5abac6fc97ad787d7b",
     "tamanho": 84265081,
     "notas": [
-      "O servidor das sessoes agora fica numa maquina na nuvem, sempre no ar (nao depende mais do PC do Erik ligado). Fila de verdade na Sala do Erik: voce entra na fila e entra sozinho na sua vez."
+      "Ajuste pequeno no painel do Host (o servidor que fica na nuvem). Nada muda para quem joga."
     ],
-    "data": "2026-11-27"
+    "data": "2026-12-02"
   },
   "endereco": "https://host.erikcarr.com",
   "enderecoEm": "2026-11-27T19:40:13.214Z",
