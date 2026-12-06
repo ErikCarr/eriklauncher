@@ -13,14 +13,14 @@
     "assinatura": "MEUCIHbGvfYD4UaUqXzLf1Ce6S1TA8X5AZFkdiB9fa8/1UC0AiEAhYKNjB6B1qnCLVHyYg8vV9Fajn/OF4tEZMGZR+a6mJ4="
   },
   "celular": {
-    "versao": "1.47.1",
-    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-celular-v1.47.1/EriKLauncher-Celular-v1.47.1.apk",
-    "sha256": "a984206df32e7adf5332937975af936ec12c191ef15fdf5abac6fc97ad787d7b",
+    "versao": "1.47.2",
+    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-celular-v1.47.2/EriKLauncher-Celular-v1.47.2.apk",
+    "sha256": "7b13fe9951e27246648079fcfab9535c3b066db875b08936038af8f79fa7c461",
     "tamanho": 84265081,
     "notas": [
-      "Ajuste pequeno no painel do Host (o servidor que fica na nuvem). Nada muda para quem joga."
+      "Ajustes pequenos (as correcoes desta versao sao para o launcher de PC)."
     ],
-    "data": "2026-12-02"
+    "data": "2026-12-06"
   },
   "endereco": "https://host.erikcarr.com",
   "enderecoEm": "2026-11-27T19:40:13.214Z",
