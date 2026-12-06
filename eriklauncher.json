@@ -1,14 +1,16 @@
 {
   "pc": {
-    "versao": "1.47.1",
-    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-v1.47.1/EriKLauncher-v1.47.1.exe",
-    "sha256": "cdb0965815e9b2e3c569bca00fa9813bfa97eacfa28e9d2cb7b909f5d9904d29",
-    "tamanho": 100847683,
+    "versao": "1.47.2",
+    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-v1.47.2/EriKLauncher-v1.47.2.exe",
+    "sha256": "6935793eacb2f9f8e50bce9bba3d1da3627c93c08d718c74760b3579d61818ca",
+    "tamanho": 100849402,
     "notas": [
-      "Ajuste pequeno no painel do Host (o servidor que fica na nuvem). Nada muda para quem joga."
+      "Depois que o Among Us atualiza, o launcher baixa o preparo pronto do jogo novo em vez de refazer tudo na abertura (quando o pacote do jogo novo estiver publicado).",
+      "Corrigido o erro \"illegal operation on a directory\" com o jogo num HD ou pendrive que nao aceita atalho de arquivo (exFAT/FAT32): agora o launcher copia o jogo.",
+      "No Jogar normal, a tela sai do \"Carregando\" assim que o jogo termina de abrir."
     ],
-    "data": "2026-12-02",
-    "assinatura": "MEYCIQC6SDzbjpah5ve4ppdo1eeYyuBPR8vK2jC8C7D67pJApAIhAPQCn8dwN/bdNobb56NMtsaJlPq5HHIGCF0m4vwqprEb"
+    "data": "2026-12-06",
+    "assinatura": "MEUCIHbGvfYD4UaUqXzLf1Ce6S1TA8X5AZFkdiB9fa8/1UC0AiEAhYKNjB6B1qnCLVHyYg8vV9Fajn/OF4tEZMGZR+a6mJ4="
   },
   "celular": {
     "versao": "1.47.1",
