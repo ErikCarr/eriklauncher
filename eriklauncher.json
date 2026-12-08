@@ -13,14 +13,16 @@
     "assinatura": "MEUCIHbGvfYD4UaUqXzLf1Ce6S1TA8X5AZFkdiB9fa8/1UC0AiEAhYKNjB6B1qnCLVHyYg8vV9Fajn/OF4tEZMGZR+a6mJ4="
   },
   "celular": {
-    "versao": "1.47.2",
-    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-celular-v1.47.2/EriKLauncher-Celular-v1.47.2.apk",
-    "sha256": "7b13fe9951e27246648079fcfab9535c3b066db875b08936038af8f79fa7c461",
-    "tamanho": 84265081,
+    "versao": "1.47.3",
+    "url": "https://github.com/ErikCarr/eriklauncher/releases/download/launcher-celular-v1.47.3/EriKLauncher-Celular-v1.47.3.apk",
+    "sha256": "7da50cc7bea289864c37ff869da7fe00ca9d6d4d3e2716a10789556d89547e6a",
+    "tamanho": 84297849,
     "notas": [
-      "Ajustes pequenos (as correcoes desta versao sao para o launcher de PC)."
+      "Pronto para o Among Us 2026.12.1.",
+      "Se o jogo estiver so esperando um toque para abrir, a tela agora avisa: \"Toque na tela\".",
+      "Em celulares Xiaomi, POCO e Redmi com o erro \"O motor nao conseguiu iniciar\", cada nova tentativa usa um jeito diferente de abrir."
     ],
-    "data": "2026-12-06"
+    "data": "2026-12-08"
   },
   "endereco": "https://host.erikcarr.com",
   "enderecoEm": "2026-11-27T19:40:13.214Z",
