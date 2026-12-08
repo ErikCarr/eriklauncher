@@ -2,6 +2,15 @@
   "formato": 1,
   "pacotes": [
     {
+      "codigo": 7794,
+      "md5": "0b0ab79559a4243e720b522c95f984b0",
+      "motor": "1.7.1",
+      "url": "https://github.com/ErikCarr/eriklauncher/releases/download/interop-pronto/interop-7794-0b0ab795.zip",
+      "sha256": "adc62089dae4dd625a78f7e63e53f4269c716d349c635c7b0b47de787e585b1a",
+      "tamanho": 10576885,
+      "data": "2026-12-08"
+    },
+    {
       "codigo": 7616,
       "md5": "8c20d59ebfb571445f842135cc957be4",
       "motor": "1.7.1",
