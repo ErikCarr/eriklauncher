@@ -38,6 +38,17 @@
       "unityLibs": true,
       "unityLibsArquivos": 66,
       "data": "2026-11-08"
+    },
+    {
+      "codigo": 7794,
+      "md5": "0b0ab79559a4243e720b522c95f984b0",
+      "motor": "1.7.1",
+      "url": "https://github.com/ErikCarr/eriklauncher/releases/download/interop-pronto/interop-7794-0b0ab795-v2.zip",
+      "sha256": "97cceff1f7dffeef22f8bb04e6f7acff3b96fab4199256290991f39ce7e786a3",
+      "tamanho": 12481409,
+      "unityLibs": true,
+      "unityLibsArquivos": 66,
+      "data": "2026-12-08"
     }
   ],
   "pc": [
